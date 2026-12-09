@@ -5,6 +5,11 @@
 
 **English overview:** Upload a photo and get a vertical 3:4 surrealist collage poster — the top half keeps your photo untouched, the bottom half continues its lines, roads, rivers or light trails into a hand-drawn ink world on warm ivory paper, with 1–3 tiny ink figures pulling, winding, painting or maintaining the scene, plus one witty handwritten caption. Four style modules (classic ink doodle, tactile desktop objects, night-shift maintenance crew IP, day-to-night backstage seam) and a 3-second loop micro-animation workflow. Works with any image-generation model (GPT Image 2.6 GIF output, Seedance, Veo) — or outputs ready-to-copy prompts when no generator is available.
 
+<p align="center">
+  <img src="examples/example-river-train.jpg" width="420" alt="Module A — river barges extended into a rope-pulling doodle">
+</p>
+<p align="center"><em>Module A · 把湄南河上的驳船队，画成一根被小人拉动的绳子</em></p>
+
 ## 风格定位
 
 本技能面向**混合媒介编辑插画（Mixed-Media Editorial Illustration / Surrealist Photo-Doodle Collage）**创作，强调“先理解照片物理结构，再在画外延续另一个世界”：
@@ -25,6 +30,25 @@
 | **Companion Motion** | 3 秒定格微动效 (`3-Second Loop Micro-Animation`) | 以上所有已生成的静态海报 | 上半部分照片 100% 静止冻结 + 下半部分手绘线条 12fps 翻页微循环 |
 
 > 一图四风：示例中的曼谷湄南河照片同时跑了 Module A、Module B、Module C、Module D 四种风格——同一张原图，四种世界。
+
+## 效果展示
+
+| Module A 经典手绘小人 | Module A 经典手绘小人 | Module A 经典手绘小人 |
+| :---: | :---: | :---: |
+| <img src="examples/example-river-train.jpg" width="300" alt="River barges pulled by an ink figure"> | <img src="examples/example-light-yarn.jpg" width="300" alt="Overpass light trails wound into yarn"> | <img src="examples/example-highway-lines.jpg" width="300" alt="Highland highway painted by ink figures"> |
+| 驳船队 → 拉绳小人 | 立交光轨 → 绕线球 | 高原公路 → 画线小人 |
+
+| Module B 桌面微物 | Module C 夜班维护组 | Module D 昼夜夹层 |
+| :---: | :---: | :---: |
+| <img src="examples/example-module-b-desktop-object.png" width="300" alt="Giant paperclip pushed by ink figures"> | <img src="examples/example-module-c-night-shift.png" width="300" alt="Maintenance crew smoothing the river"> | <img src="examples/example-module-d-day-night-seam.png" width="300" alt="Day-to-night backstage seam"> |
+| 回形针推驳船 | 维护日志 #07：抚平河流 | 白天拉夜幕，插电点灯 |
+
+### 3 秒微动效
+
+<p align="center">
+  <img src="examples/example-river-train.gif" width="420" alt="3-second loop: ink figures pulling the river train">
+</p>
+<p align="center"><em>上半照片完全静止，下半墨线小人以 12fps 翻页节奏拉动绳子</em></p>
 
 ### 环境自适应执行策略
 
